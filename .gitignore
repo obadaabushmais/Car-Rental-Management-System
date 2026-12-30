@@ -1,0 +1,16 @@
+# Private database settings
+db.properties
+
+# Database files
+database/
+*.db
+
+# NetBeans
+nbproject/private/
+
+# Build files
+target/
+
+# IDE files
+.idea/
+*.iml
